@@ -1,5 +1,7 @@
 # Wowhead MCP
 
+> No longer maintained. Since December 2026 Wowhead blocks scripted requests to its WoW Forever database (403 "Request blocked" from CloudFront), so `search` and `get_page` fail for Forever items, NPCs, quests, spells, zones and listings. Other versions, Forever guides and `get_news` still worked on 2026-12-17. A fix would mean routing around that block, which this project will not do, so work on it has stopped.
+
 Lets AI agents read Wowhead for every World of Warcraft version: items, drops, quests, NPCs, spells, guides, news and patch notes. It is a read-only MCP server that runs on your own computer and needs no account, key or browser.
 
 Unofficial and not affiliated with Wowhead or Blizzard.
